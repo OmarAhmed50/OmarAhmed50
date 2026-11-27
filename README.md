@@ -24,7 +24,7 @@ Visual design and branding through The Design Maestro
 
 - TECHNICAL STACK
 
-Mobile: Android, built 4 apps using Kotlin.
+Mobile: Android, built 4 apps using Kotlin in Android Studio.
 
 Web3: Blockchain fundamentals and decentralized application concepts
 
