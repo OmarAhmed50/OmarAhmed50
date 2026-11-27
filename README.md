@@ -1,6 +1,6 @@
 Omar Ahmed Kamel
 
-Computer Engineering student at Ahram Canadian University, based in Egypt.
+Computer Engineering.
 
 I build Android applications and work in the Web3 and blockchain space.
 I also run The Design Maestro, a freelance design brand.
